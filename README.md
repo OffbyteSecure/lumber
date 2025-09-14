@@ -11,3 +11,12 @@
 -   **Output Compression**: Supports Gzip compression to save disk space.
 -   **Table Exclusion**: Easily exclude specific tables or collections from your dump.
 -   **Customizable**: Adjust batch size and the number of workers to fit your needs.
+
+## Installation
+
+Install the library using:
+
+```bash
+go install github.com/OffbyteSecure/lumber@v1.0.1
+
+```
