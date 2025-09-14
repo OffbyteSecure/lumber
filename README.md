@@ -1,8 +1,8 @@
-# Dumper
+# Lumber
 
 **A powerful and flexible command-line tool for database backups.**
 
-`Dumper` is a Go-based CLI utility that simplifies the process of creating backups for various databases, including PostgreSQL, MySQL, and MongoDB. It's built on top of the `dump_util` library and offers features like compression, batch processing, and table exclusion to ensure efficient and customized database dumps.
+`Lumber` is a Go-based CLI utility that simplifies the process of creating backups for various databases, including PostgreSQL, MySQL, and MongoDB. It's built on top of the `https://github.com/OffbyteSecure/dump_util.git` library and offers features like compression, batch processing, and table exclusion to ensure efficient and customized database dumps.
 
 ## Features
 
